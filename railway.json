@@ -1,22 +1,17 @@
 {
-  "$schema": "https://railway.app/railway.schema.json",
   "services": {
     "backend": {
       "source": {
         "root": "/backend"
       },
       "config": {
-        "numReplicas": 1,
         "healthcheckPath": "/api/v1/health"
       }
     },
     "frontend": {
       "source": {
         "root": "/frontend"
-      },
-      "config": {
-        "numReplicas": 1
       }
     }
   }
-}
+}
